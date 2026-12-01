@@ -1,103 +1,156 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Privacidade — Prontu Kids</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de Privacidade · Prontu Kids</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-  :root { --roxo: #7B6EF6; --texto: #2A2D3E; --cinza: #5A5F7A; --borda: #E6E8F0; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: #F7F8FC; color: var(--texto); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  header { background: var(--roxo); color: #fff; padding: 20px 16px; }
-  header .marca { font-weight: 800; font-size: 20px; }
-  header .lema { font-size: 13px; opacity: .85; }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
-  h1 { color: var(--roxo); font-size: 26px; line-height: 1.25; margin: 0 0 6px; }
-  .data { color: var(--cinza); font-size: 14px; margin: 0 0 20px; }
-  section { background: #fff; border: 1px solid var(--borda); border-radius: 16px; padding: 16px 18px; margin: 0 0 12px; }
-  h2 { font-size: 17px; color: var(--roxo); margin: 0 0 8px; }
-  p { margin: 0 0 10px; } p:last-child { margin-bottom: 0; }
-  ul, ol { margin: 0 0 10px; padding-left: 22px; } li { margin: 0 0 6px; }
-  .aviso { background: #FFF7E6; border-color: #FFE4B5; }
-  a { color: var(--roxo); }
-  footer { text-align: center; color: var(--cinza); font-size: 13px; padding: 0 16px 32px; }
+:root{--v:#5420D6;--vd:#2B1173;--ink:#1C1445;--mute:#585180;--line:#E6E0FA;--soft:#F4F0FF;--sun:#FFC53D}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--v)}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,16px)}
+.top{background:var(--v);color:#fff;position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 90% at 85% 0%,#8A55FF,transparent 60%)}
+.nav{position:relative;display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:20px}
+.brand img{width:36px;height:36px;border-radius:10px}
+.nav .back{margin-left:auto;color:#E2D8FF;font-weight:700;font-size:15px;text-decoration:none}
+.hero{position:relative;padding:28px 0 0}
+.hero h1{margin:0;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em;font-weight:900}
+.hero p{margin:10px 0 0;color:#E2D8FF;font-weight:600}
+.tabs{display:flex;gap:4px;margin-top:26px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;white-space:nowrap;padding:12px 18px;border-radius:14px 14px 0 0;color:#E2D8FF;text-decoration:none;font-weight:800;font-size:15px}
+.tabs a.on{background:#fff;color:var(--v)}
+.doc{display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px;padding-top:40px;padding-bottom:64px}
+.toc{position:sticky;top:24px;align-self:start;background:var(--soft);border-radius:20px;padding:18px;max-height:calc(100vh - 48px);overflow:auto}
+.toc button{all:unset;display:block;font-size:14px;font-weight:800;color:var(--mute);margin-bottom:8px}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-size:14.5px;line-height:1.45}
+.toc a{color:var(--ink);text-decoration:none;font-weight:600}
+.toc a.cur{color:var(--v);font-weight:800}
+article{max-width:720px}
+.lead{font-size:19px;color:var(--mute);margin:0 0 28px}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:36px 0 10px;display:flex;gap:12px;align-items:baseline;scroll-margin-top:16px}
+h2 span{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--v);font-size:15px;font-weight:900}
+p{margin:0 0 14px}
+article ul,article ol{margin:0 0 14px;padding-left:24px}
+li{margin:0 0 6px}
+.box{background:#FFF6DE;border-radius:18px;padding:16px 20px;margin:18px 0}
+.box p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mute);font-size:14.5px}
+footer a{color:inherit}
+.fg{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+.fg .brand{color:var(--ink)}
+@media(max-width:860px){.doc{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:24px}.toc{position:static;max-height:none}
+.toc button{cursor:pointer;margin:0}.toc button::after{content:" ▾"}.toc.open button::after{content:" ▴"}
+.toc ol{display:none;margin-top:10px}.toc.open ol{display:grid}}
+@media(max-width:600px){.tabs a{padding:11px 13px;font-size:14px}}
 </style>
+<noscript><style>.toc ol{display:grid!important}.toc button::after{content:none!important}</style></noscript>
 </head>
 <body>
-<header><div class="marca">Prontu Kids</div><div class="lema">Cuidar hoje, colher amanhã.</div></header>
-<main>
-<h1>Política de Privacidade</h1>
-<p class="data">Atualizada em 16 de outubro de 2026.</p>
-<section><p>A ABN Code Soluções Ltda, responsável pelo Prontu Kids, tem o compromisso de proteger a privacidade e os dados pessoais das crianças e de seus responsáveis.</p><p>Esta Política de Privacidade explica como coletamos, usamos, armazenamos e protegemos essas informações.</p></section>
-<section><h2>Quem Somos</h2>
-<p>O Prontu Kids é um aplicativo de acompanhamento e organização do desenvolvimento infantil, criado para ajudar pais e responsáveis legais a centralizar informações importantes relacionadas à saúde, crescimento, vacinas, histórico médico e marcos do desenvolvimento da criança.</p>
-<p>O aplicativo possui caráter exclusivamente informativo e organizacional, não realizando diagnósticos médicos, psicológicos ou terapêuticos.</p>
-<p>Responsável: ABN Code Soluções Ltda (CNPJ 69.636.824/0001-59)</p>
-<p>Contato: contato@prontukids.com.br</p></section>
-<section><h2>Quem Pode Utilizar o Aplicativo</h2>
-<p>O Prontu Kids é destinado exclusivamente a pais, mães e responsáveis legais. O aplicativo não é destinado ao uso direto por crianças, e nenhuma criança pode criar uma conta própria.</p>
-<p>Ao utilizar o aplicativo, você declara ser maior de 18 anos ou responsável legal pela criança cadastrada.</p></section>
-<section><h2>Quais Dados Coletamos</h2>
-<p>3.1 Dados do Responsável</p>
-<p>Podemos coletar: nome, endereço de e-mail, foto de perfil, credenciais de acesso e dados básicos da conta.</p>
-<p>3.2 Dados da Criança</p>
-<p>O responsável poderá inserir informações como: nome, data de nascimento, sexo, peso, altura, histórico médico, alergias, medicamentos, vacinas, consultas e marcos do desenvolvimento.</p>
-<p>3.3 Dados Técnicos</p>
-<p>Coletamos informações técnicas para melhorar a estabilidade, como modelo do dispositivo, sistema operacional e logs de erro.</p></section>
-<section><h2>Como Utilizamos os Dados</h2>
-<p>Os dados coletados são utilizados para: criar e manter sua conta, armazenar informações da criança, acompanhar marcos do desenvolvimento, organizar histórico médico, controlar vacinas, gerar relatórios, exportar documentos em PDF e melhorar funcionalidades do aplicativo.</p></section>
-<section><h2>Dados Sensíveis e de Saúde</h2>
-<p>O Prontu Kids pode armazenar informações relacionadas à saúde infantil fornecidas pelo responsável. Essas informações são consideradas dados sensíveis nos termos da Lei Geral de Proteção de Dados (LGPD).</p>
-<p>A coleta e tratamento desses dados ocorrem com base no seu consentimento explícito e com medidas reforçadas de segurança.</p></section>
-<section><h2>Dados Infantis</h2>
-<p>Os dados infantis são armazenados com proteção especial. Apenas o responsável legal que criou a conta tem acesso direto aos dados da criança, incluindo informações de saúde, desenvolvimento e crescimento.</p>
-<p>Nenhuma criança terá sua conta removida ou compartilhada sem consentimento expresso do responsável legal.</p></section>
-<section><h2>Login com Google</h2>
-<p>O Prontu Kids oferece a opção de login através da conta Google. Ao utilizar essa funcionalidade, você autoriza a ABN Code Soluções Ltda a acessar informações básicas de sua conta Google, como nome e e-mail.</p>
-<p>A política de privacidade do Google também se aplica nesse contexto. O Prontu Kids não compartilha sua senha com o Google.</p></section>
-<section><h2>Permissões do Dispositivo</h2>
-<p>O Prontu Kids pode solicitar acesso aos seguintes recursos do seu aparelho, sempre com o seu consentimento e apenas quando necessário:</p>
-<ul><li>Câmera e Galeria de Fotos: para adicionar fotos da criança, anexar resultados de exames e imagens de vacinas.</li><li>Localização: para buscar unidades de saúde do SUS e profissionais próximos de você (apenas quando você opta por buscar). A localização é usada só para essa busca, nos nossos próprios servidores, e não é guardada.</li><li>Notificações: para enviar lembretes de consultas, vacinas previstas e avisos importantes sobre o desenvolvimento da criança.</li></ul>
-<p>Nenhuma dessas permissões é obrigatória para usar o app. Você pode revogá-las a qualquer momento nas configurações do seu aparelho, sem perder o acesso às demais funcionalidades.</p></section>
-<section><h2>Analytics e Monitoramento</h2>
-<p>A ABN Code Soluções Ltda não usa ferramentas de análise de terceiros nem publicidade. Registramos apenas dados técnicos de funcionamento (por exemplo, erros), sem dados pessoais ou de saúde, para manter o aplicativo estável.</p></section>
-<section><h2>Compartilhamento de Dados</h2>
-<p>A ABN Code Soluções Ltda não vende os dados inseridos no Prontu Kids nem os usa para publicidade. Para o app funcionar, contamos com prestadores de serviço (operadores, na LGPD) que tratam os dados só para executar o serviço, seguindo as nossas instruções:</p>
-<ul><li>Supabase: hospedagem do banco de dados, dos arquivos e das funções do app.</li><li>Anthropic (inteligência artificial): quando você usa um recurso de IA, enviamos só as informações necessárias para gerar aquele conteúdo. Por exemplo: idade, faixa etária, prematuridade e marcos do desenvolvimento (texto para a consulta); e idade, sexo, consultas, pesos, alturas e totais de registros (resumo do relatório). A sua localização não é enviada à Anthropic: a busca de serviços de saúde usa o cadastro oficial do Ministério da Saúde, nos nossos próprios servidores. O nome da criança não é enviado. A Anthropic não usa esses dados para treinar modelos e os apaga em até 30 dias, salvo obrigação legal ou conteúdo sinalizado por violar as políticas de uso dela. Esse processamento acontece fora do Brasil (transferência internacional, art. 33 da LGPD).</li><li>Stripe, Inc. (Estados Unidos) — processamento de pagamentos.</li><li>Apple, Google e RevenueCat: assinatura pelo aplicativo.</li><li>Resend: envio de e-mails.</li></ul>
-<p>Fora desses casos, os dados só são compartilhados para cumprir obrigação legal ou ordem judicial e para proteção contra fraudes, ou com o seu consentimento.</p></section>
-<section><h2>Onde os Dados São Armazenados</h2>
-<p>Os dados são armazenados no Supabase, em servidores localizados em São Paulo (Brasil), com criptografia em trânsito e em repouso. O processamento feito pela inteligência artificial (seção 9) acontece fora do Brasil.</p>
-<p>O acesso aos servidores é restrito a pessoal autorizado e protegido por múltiplas camadas de segurança.</p></section>
-<section><h2>Segurança das Informações</h2>
-<p>Adotamos medidas técnicas e organizacionais razoáveis para proteger os dados contra acesso não autorizado, alteração indevida, perda e destruição.</p>
-<p>Isso inclui: criptografia de dados, firewalls, autenticação multi-camadas, testes de segurança regulares e auditoria de acesso.</p>
-<p>Nenhum sistema é 100% seguro, mas nos empenhamos ao máximo na proteção de seus dados.</p></section>
-<section><h2>Exportação e Compartilhamento de Relatórios</h2>
-<p>O Prontu Kids permite que você exporte informações em PDF e compartilhe relatórios com profissionais ou responsáveis.</p>
-<p>Ao exportar relatórios, você mantém total controle sobre quem recebe essas informações. O Prontu Kids não envia automaticamente dados para profissionais de saúde.</p>
-<p>Verifique a confidencialidade do destinatário antes de compartilhar informações sensíveis.</p></section>
-<section><h2>Exclusão de Conta e Dados</h2>
-<p>Você pode excluir sua conta a qualquer momento através do Perfil ou via contato@prontukids.com.br.</p>
-<p>Ao excluir sua conta, todos os dados serão removidos permanentemente, incluindo informações da criança, histórico médico e relatórios. Essa ação é irreversível.</p>
-<p>Podemos reter informações por tempo limitado apenas para cumprir obrigações legais.</p></section>
-<section><h2>Seus Direitos (LGPD)</h2>
-<p>Nos termos da Lei Geral de Proteção de Dados (LGPD), você poderá solicitar:</p>
-<ul><li>Confirmação de que seus dados são tratados</li><li>Acesso completo aos seus dados</li><li>Correção de dados incompletos, inexatos ou desatualizados</li><li>Exclusão de dados não necessários</li><li>Portabilidade dos dados para outro prestador</li><li>Revogação do consentimento</li></ul>
-<p>Solicitações podem ser feitas para: contato@prontukids.com.br</p>
-<p>Responderemos em até 15 dias úteis.</p></section>
-<section><h2>Retenção de Dados</h2>
-<p>Os dados são mantidos enquanto sua conta estiver ativa. Após a exclusão da conta, informações serão removidas permanentemente em até 90 dias.</p>
-<p>Exceções: dados necessários para cumprir obrigações legais, fiscais ou regulatórias podem ser retidos conforme exigido por lei.</p></section>
-<section><h2>Alterações desta Política</h2>
-<p>Esta Política de Privacidade poderá ser atualizada periodicamente para refletir mudanças na legislação, novas funcionalidades ou melhorias nas práticas de segurança.</p>
-<p>Notificaremos você sobre alterações significativas via e-mail ou dentro do aplicativo. O uso continuado do Prontu Kids após alterações representa concordância com a política atualizada.</p></section>
-<section><h2>Contato</h2>
-<p>Em caso de dúvidas, preocupações ou para exercer seus direitos relacionados a esta Política de Privacidade, entre em contato:</p>
-<p>E-mail: contato@prontukids.com.br</p>
-<p>Responsável: ABN Code Soluções Ltda (CNPJ 69.636.824/0001-59)</p>
-<p>Responderemos todas as solicitações no prazo máximo previsto em lei.</p></section>
-<section class="aviso"><h2>Importante</h2><p>O Prontu Kids é uma ferramenta de apoio ao acompanhamento infantil e não substitui avaliação médica, psicológica, terapêutica ou profissional especializada.</p></section>
-</main>
-<footer>Prontu Kids · <a href="/privacidade/">Política de Privacidade</a> · <a href="/termos/">Termos de Uso</a> · <a href="/excluir-conta/">Excluir conta e dados</a> · <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a></footer>
+<header class="top"><div class="wrap">
+<nav class="nav"><a class="brand" href="https://prontukids.com.br"><img src="/icone.png" alt="">Prontu Kids</a><a class="back" href="https://prontukids.com.br">← Voltar ao site</a></nav>
+<div class="hero"><h1>Política de Privacidade</h1><p>Versão 1.1 · 23 de novembro de 2026</p>
+<nav class="tabs" aria-label="Documentos"><a class="on" aria-current="page" href="/privacidade/">Privacidade</a><a href="/termos/">Termos de uso</a><a href="/excluir-conta/">Excluir conta</a></nav></div>
+</div></header>
+<div class="wrap doc">
+<nav class="toc" aria-label="Nesta página"><button type="button" aria-expanded="false">Nesta página: 16 seções</button><ol><li><a class="cur" href="#s1">1. Quem somos</a></li><li><a href="#s2">2. Quem pode usar o aplicativo</a></li><li><a href="#s3">3. Quais dados coletamos</a></li><li><a href="#s4">4. Como usamos os dados</a></li><li><a href="#s5">5. Dados sensíveis e de saúde</a></li><li><a href="#s6">6. Dados infantis</a></li><li><a href="#s7">7. Login com Google e Apple</a></li><li><a href="#s8">8. Permissões do aparelho, localização e endereços</a></li><li><a href="#s9">9. Analytics, publicidade e registros técnicos</a></li><li><a href="#s10">10. Compartilhamento de dados e inteligência artificial</a></li><li><a href="#s11">11. Onde os dados ficam e como os protegemos</a></li><li><a href="#s12">12. Exportação e compartilhamento de relatórios</a></li><li><a href="#s13">13. Exclusão da conta e retenção</a></li><li><a href="#s14">14. Seus direitos (LGPD)</a></li><li><a href="#s15">15. Alterações desta política e contato</a></li><li><a href="#s16">16. Importante</a></li></ol></nav>
+<article>
+<p class="lead">A ABN Code Soluções Ltda, responsável pelo Prontu Kids, protege a privacidade e os dados pessoais das crianças e de seus responsáveis. Esta política explica, em linguagem simples, como coletamos, usamos, guardamos e protegemos essas informações.</p>
+<h2 id="s1"><span>1</span>Quem somos</h2>
+<p>O Prontu Kids é um aplicativo que ajuda pais, mães e responsáveis legais a organizar em um só lugar informações sobre a saúde e o desenvolvimento da criança: crescimento, vacinas, histórico médico, consultas e marcos do desenvolvimento. O aplicativo é informativo e organizacional. Ele não faz diagnóstico médico, psicológico ou terapêutico.</p>
+<p>A ABN Code Soluções Ltda, CNPJ 69.636.824/0001-59, é a controladora dos dados pessoais tratados no aplicativo, porque decide para que e como eles são usados. Sede: Rua Fernando Ferrari, nº 427-304, bairro Serrano, Canela/RS, CEP 95.686-021.</p>
+<p class="box">O encarregado pelo tratamento de dados pessoais é Anderson Dutra de Macedo. O canal para qualquer assunto de privacidade e proteção de dados é <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a>.</p>
+<h2 id="s2"><span>2</span>Quem pode usar o aplicativo</h2>
+<p>O Prontu Kids é destinado a pais, mães e responsáveis legais. Não é destinado ao uso direto por crianças, e nenhuma criança pode criar conta própria.</p>
+<p>Ao cadastrar uma criança, o usuário declara ter legitimidade para fazê-lo. Para tratar os dados de saúde, pedimos um consentimento específico para cada criança, com registro de data e versão do texto aceito. Hoje essa verificação se baseia nessas declarações e no consentimento registrado. Não pedimos documento nem comprovamos o vínculo entre o usuário e a criança.</p>
+<p class="box">Se alguém cadastrar uma criança sem ter legitimidade, o responsável verdadeiro pode contestar o cadastro pelo canal de privacidade (<a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a>). O melhor interesse da criança orienta todas as nossas decisões sobre os dados dela.</p>
+<h2 id="s3"><span>3</span>Quais dados coletamos</h2>
+<p>3.1 Dados do responsável: nome, e-mail e credenciais de acesso. Se você entrar com Google ou Apple, também recebemos os dados básicos desses serviços (seção 7).</p>
+<p>3.2 Dados da criança: o responsável decide o que inserir. Podem ser nome, data de nascimento, sexo, prematuridade, peso, altura, histórico médico, alergias, medicamentos, vacinas, consultas, exames (inclusive fotos e arquivos anexados) e marcos do desenvolvimento.</p>
+<p>3.3 Suporte: se você abrir um chamado, guardamos a mensagem, os anexos e o seu nome e e-mail.</p>
+<p>3.4 Assinatura: o identificador da sua conta, que o RevenueCat recebe assim que você entra no aplicativo, e os dados da compra feita na Apple ou no Google, inclusive do teste grátis, que chegam por meio do RevenueCat (seção 10).</p>
+<p>3.5 Consentimentos: guardamos o registro de cada aceite ou revogação, com data, versão da política e o texto aceito.</p>
+<p>3.6 Dados técnicos: modelo e sistema do aparelho, endereço IP e registros de funcionamento e de erro. Esses registros podem conter o identificador interno da sua conta, que é dado pessoal. Mantemos também um registro de auditoria sem conteúdo (seção 9) e contagens anônimas, sem identificação, de dicas que o aplicativo exibe e que as pessoas dispensam.</p>
+<p>3.7 Localização e endereços: só nas situações da seção 8.</p>
+<p>3.8 Campos obrigatórios e opcionais: cada tela mostra o que é necessário para a função. Evite colocar dados de outras pessoas em campos livres e anexos.</p>
+<h2 id="s4"><span>4</span>Como usamos os dados</h2>
+<p>Cada uso dos dados tem uma finalidade e uma base legal da LGPD (arts. 7º e 11). Não usamos dados sensíveis para finalidades diferentes das que informamos aqui.</p>
+<ul><li>Criar e manter a conta, e permitir o login. Dados: dados do responsável. Base legal: execução do contrato (art. 7º, V). Com quem compartilhamos: Supabase; Google ou Apple, se você entrar com eles. Por quanto tempo guardamos: enquanto a conta estiver ativa.</li><li>Guardar e organizar os registros da criança: crescimento, vacinas, consultas, exames e marcos. Dados: dados da criança, inclusive de saúde. Base legal: consentimento específico e destacado do responsável, dado por criança (arts. 11, I, e 14, § 1º). Com quem compartilhamos: Supabase. Por quanto tempo guardamos: enquanto a conta estiver ativa, ou até você revogar o consentimento de saúde da criança.</li><li>Gerar relatórios e exportar PDF. Dados: dados da criança. Base legal: os mesmos do item anterior. Com quem compartilhamos: Ninguém: o PDF é gerado no seu aparelho. Por quanto tempo guardamos: no seu aparelho, até você apagar.</li><li>Recursos de inteligência artificial (opcionais). Dados: dados limitados descritos na seção 10. Base legal: consentimento específico para IA, separado dos demais (art. 11, I), que também informa o tratamento no exterior (art. 33, VIII). Com quem compartilhamos: Anthropic. Por quanto tempo guardamos: não guardamos; a Anthropic apaga em até 30 dias.</li><li>Buscar serviços de saúde próximos. Dados: localização aproximada, só quando você pede. Base legal: consentimento, dado pela permissão do aparelho (art. 7º, I). Com quem compartilhamos: Nossos servidores, que não a guardam; OpenStreetMap, só para o endereço que você digita. Por quanto tempo guardamos: não é guardada.</li><li>Assinatura e cobrança. Dados: identificador da conta e dados da compra, inclusive do teste grátis da loja. Base legal: execução do contrato (art. 7º, V). Com quem compartilhamos: RevenueCat; Apple e Google. Por quanto tempo guardamos: enquanto a conta existir; os registros de pagamento nas lojas seguem as regras e a lei aplicáveis a elas.</li><li>Atender pedidos de suporte. Dados: dados do chamado. Base legal: execução do contrato (art. 7º, V). Com quem compartilhamos: Supabase; Resend, para a confirmação por e-mail. Por quanto tempo guardamos: enquanto a conta estiver ativa; o chamado é apagado com a conta.</li><li>Segurança, prevenção a fraudes e estabilidade. Dados: registros técnicos e de auditoria, sem conteúdo. Base legal: legítimo interesse (art. 7º, IX) e obrigação legal (art. 7º, II). Com quem compartilhamos: Supabase. Por quanto tempo guardamos: registros técnicos: pelo período curto do provedor. Auditoria: 5 anos.</li><li>Cumprir obrigações legais e responder a autoridades. Dados: conforme a exigência. Base legal: obrigação legal (art. 7º, II). Com quem compartilhamos: Autoridades, quando a lei exigir. Por quanto tempo guardamos: pelo prazo que a lei exigir.</li></ul>
+<p>Não vendemos dados, não fazemos publicidade e não usamos dados da criança para criar perfis comerciais.</p>
+<h2 id="s5"><span>5</span>Dados sensíveis e de saúde</h2>
+<p>Informações sobre a saúde da criança são dados pessoais sensíveis. Para tratá-las, pedimos um consentimento específico, destacado e informado, por criança, para finalidades determinadas. O consentimento para os recursos de inteligência artificial é pedido à parte, e você pode usar o aplicativo sem ele.</p>
+<p>Você pode revogar cada consentimento a qualquer momento, em Minha conta → Privacidade e consentimentos. As consequências são estas:</p>
+<ul><li>Revogar o consentimento de saúde de uma criança apaga os dados de saúde dela.</li><li>Revogar o consentimento parental remove o cadastro da criança.</li><li>Revogar o consentimento de IA apenas desliga os recursos de IA.</li></ul>
+<p>Outras hipóteses do art. 11 da LGPD só serão usadas quando realmente couberem. O tratamento segue os princípios da necessidade e da minimização e o melhor interesse da criança.</p>
+<h2 id="s6"><span>6</span>Dados infantis</h2>
+<p>Os dados de crianças têm proteção reforçada. Hoje cada criança pertence a uma única conta de responsável, e o aplicativo não permite compartilhar a criança com outra conta.</p>
+<p>O acesso funciona assim:</p>
+<ul><li>Os dados de saúde são lidos e alterados apenas pela conta do responsável, e só enquanto o consentimento de saúde estiver ativo. O banco de dados impõe essa regra.</li><li>A administração do aplicativo não lê os dados de saúde das crianças pelo aplicativo. Ela vê contas, chamados de suporte e contagens.</li><li>Quem administra o servidor do banco de dados pode, tecnicamente, acessar os dados. Esse acesso é restrito à equipe responsável e protegido por senha e controles do provedor.</li></ul>
+<p>Se houver desacordo entre responsáveis da mesma criança, como na guarda compartilhada, analisaremos o pedido pelo canal de privacidade, verificando a legitimidade de quem pede e o melhor interesse da criança.</p>
+<h2 id="s7"><span>7</span>Login com Google e Apple</h2>
+<p>O aplicativo pode oferecer login com a sua conta Google ou Apple. Nesse caso recebemos as informações básicas liberadas pelo serviço escolhido, que são nome, e-mail, um identificador da sua conta e, no Google, a foto de perfil. Não pedimos permissões além das padrão. Não recebemos nem guardamos a senha da sua conta Google ou Apple. O tratamento feito por esses serviços segue as políticas deles.</p>
+<h2 id="s8"><span>8</span>Permissões do aparelho, localização e endereços</h2>
+<p>Nenhuma permissão é obrigatória para usar as demais funções, e você pode retirá-las a qualquer momento nas configurações do aparelho.</p>
+<ul><li>Fotos e arquivos: ao adicionar a foto da criança ou um exame, o sistema abre o seletor de câmera, galeria ou arquivos. Só o que você escolher é enviado ao aplicativo.</li><li>Localização: só quando você pede para buscar serviços de saúde próximos, públicos e particulares. As coordenadas vão apenas ao nosso servidor, que procura em uma cópia do cadastro nacional de estabelecimentos de saúde (CNES) e devolve até cinco resultados. Não gravamos as coordenadas, não as colocamos nos registros e não as enviamos à IA nem a terceiros. Você também pode buscar por município, sem usar o GPS.</li><li>Endereço da consulta: ao digitar o local de uma consulta, o aparelho envia o texto digitado e o seu endereço IP diretamente ao OpenStreetMap (serviço Nominatim), para sugerir endereços. Não digite dados de saúde nesse campo. O endereço escolhido é guardado na consulta.</li><li>Mapas: o botão “Como chegar” abre o Google Maps fora do aplicativo. A partir daí valem as regras do Google.</li><li>Notificações: os lembretes, como os de vacina e de consulta, são criados e exibidos no próprio aparelho, com base nos dados que já estão no aplicativo. O conteúdo deles não é enviado a nenhum serviço. O aplicativo pede a sua permissão antes de mostrar avisos.</li></ul>
+<h2 id="s9"><span>9</span>Analytics, publicidade e registros técnicos</h2>
+<p>Não usamos ferramentas de análise de comportamento de terceiros nem publicidade.</p>
+<p>Os servidores guardam registros técnicos para manter o serviço seguro e estável. Eles podem conter o identificador interno da conta, identificadores de assinatura, mensagens de erro e a especialidade buscada na procura de serviços de saúde, sempre sem coordenadas. Não registramos nome de criança, dado de saúde nem o conteúdo das solicitações à IA. O acesso aos registros é restrito, e eles ficam guardados apenas pelo período curto definido pelo provedor de hospedagem.</p>
+<p>Mantemos também um registro de auditoria dos dados de saúde. Ele anota quando, por qual conta, em qual tabela e qual ação (criar, alterar ou apagar), sem guardar o conteúdo e sem registrar leituras. Ao excluir a conta, o registro deixa de apontar para você e passa a usar um código aleatório.</p>
+<h2 id="s10"><span>10</span>Compartilhamento de dados e inteligência artificial</h2>
+<p>Não vendemos dados e não os usamos para publicidade. Compartilhamos apenas o necessário, com os fornecedores abaixo:</p>
+<ul><li>Supabase — banco de dados, login, arquivos e funções do servidor. Dados recebidos: todos os dados do aplicativo. Onde: São Paulo, Brasil.</li><li>Anthropic — recursos de IA, se você ativar. Dados recebidos: os dados descritos abaixo. Onde: Estados Unidos, e outros países onde o fornecedor mantenha servidores.</li><li>RevenueCat — gestão das assinaturas feitas pelas lojas. Dados recebidos: identificador da conta e dados das compras. Onde: Estados Unidos, e outros países onde o fornecedor mantenha servidores.</li><li>Apple e Google — compras no aplicativo e, se você escolher, login. Dados recebidos: dados da compra e do login. Onde: Vários países, conforme a operação de cada empresa.</li><li>Resend — envio de e-mails: confirmação de cadastro, recuperação de senha e confirmação de chamado de suporte. Dados recebidos: e-mail do destinatário e nome do responsável, sem dado de criança ou de saúde. Onde: Estados Unidos, e outros países onde o fornecedor mantenha servidores.</li><li>OpenStreetMap (Nominatim) — sugestão de endereços. Dados recebidos: texto digitado e endereço IP. Onde: fora do Brasil.</li><li>GitHub Pages — hospedagem desta política e dos termos. Dados recebidos: dados de acesso às páginas. Onde: Estados Unidos, e outros países onde o fornecedor mantenha servidores.</li></ul>
+<p>A Supabase, a Anthropic, a RevenueCat e o Resend atuam em nosso nome e seguindo nossas instruções. Apple, Google e OpenStreetMap definem suas próprias regras para os dados que recebem. O papel de cada um (controlador ou operador) é definido pelo contrato e pela lei em cada operação.</p>
+<p>Inteligência artificial. Os recursos de IA são opcionais e só funcionam depois do seu consentimento específico. Usamos a Anthropic (modelo Claude). Em cada recurso, enviamos só isto:</p>
+<ul><li>Texto para a consulta: idade, faixa etária, prematuridade e semanas de gestação, os marcos que você marcou como “não” ou “não sei” e, só na versão completa do texto, o sexo da criança. Na versão curta, o texto usa “a criança”, sem indicar o sexo.</li><li>Resumo do relatório: idade, sexo, número de consultas, tempo entre a primeira e a última consulta (sem datas), peso e altura inicial e atual, e a quantidade de vacinas, medicamentos e exames.</li><li>Dicas do dia: apenas a faixa etária.</li></ul>
+<p>Não enviamos o nome da criança (ele é trocado por uma marca e recolocado no seu aparelho), o seu nome, o e-mail nem a localização. Isso, por si só, não garante anonimização. Não gravamos as solicitações nem as respostas. Quando você desativa a IA, o nosso servidor bloqueia o envio.</p>
+<p>Pelos termos comerciais da Anthropic, esses dados não são usados para treinar modelos e são apagados dos sistemas dela em até 30 dias, salvo obrigação legal ou conteúdo sinalizado como violador das políticas de uso. O conteúdo gerado pode conter imprecisões e não é diagnóstico.</p>
+<p>Transferências internacionais. Parte dos fornecedores trata dados fora do Brasil, principalmente nos Estados Unidos. Cada transferência segue o art. 33 da LGPD e a Resolução CD/ANPD nº 19/2024. Nos recursos de IA, a base é o seu consentimento específico e destacado, que informa que o tratamento ocorre no exterior (art. 33, VIII). Nas assinaturas, no login e nos e-mails do serviço, a transferência é necessária para executar o contrato com você (art. 33, IX, c/c art. 7º, V). Mantemos com os fornecedores contratos de tratamento de dados. Você pode pedir, pelo canal de privacidade, informações sobre o mecanismo usado em cada transferência.</p>
+<p>Outros compartilhamentos. Podemos compartilhar dados para cumprir obrigação legal, atender ordem judicial ou autoridade, proteger contra fraudes e, nos demais casos, com o seu consentimento.</p>
+<h2 id="s11"><span>11</span>Onde os dados ficam e como os protegemos</h2>
+<p>O armazenamento principal fica no Supabase, em servidores em São Paulo, Brasil. Os recursos de IA e alguns fornecedores da seção 10 tratam dados fora do Brasil.</p>
+<p>As medidas que adotamos:</p>
+<ul><li>Os dados trafegam por conexão criptografada, e o provedor do banco os criptografa em repouso.</li><li>Cada responsável só acessa os dados das próprias crianças. Essa regra é imposta pelo banco de dados, e os dados de saúde só são acessíveis com o consentimento de saúde ativo.</li><li>Fotos e exames ficam em uma área privada de arquivos, e os links para exibí-los expiram em 1 hora.</li><li>O acesso interno aos servidores é limitado a pessoas autorizadas.</li><li>Fazemos o registro de auditoria descrito na seção 9.</li></ul>
+<p>Backups. Mantemos cópias de segurança por até 7 dias: os backups diários do provedor do banco de dados e cópias próprias do banco e dos arquivos, guardadas com criptografia. Elas servem para recuperar dados em caso de falha.</p>
+<p>Nenhum sistema é totalmente imune a incidentes. Se ocorrer um incidente que possa causar risco ou dano relevante, comunicaremos os titulares e a ANPD nos termos da lei.</p>
+<h2 id="s12"><span>12</span>Exportação e compartilhamento de relatórios</h2>
+<p class="box">O aplicativo gera relatórios em PDF, e a cópia dos seus dados (um PDF e um arquivo JSON), no seu próprio aparelho. Os arquivos não são enviados a nós, não ficam guardados em nossos servidores e não existe link público para eles. A cópia dos seus dados lista as fotos e os anexos de exame, mas não os inclui; para recebê-los, escreva para <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a>. Depois de gerado, o PDF pode permanecer no armazenamento temporário do aplicativo até você limpá-lo ou desinstalar o app.</p>
+<p>Você decide com quem compartilhar o relatório, usando o menu de compartilhamento do aparelho. O Prontu Kids não envia dados automaticamente a profissionais de saúde. O relatório contém dados sensíveis, então avalie se quem vai receber é de confiança. Depois que você compartilha, o destinatário responde pelo tratamento que fizer.</p>
+<h2 id="s13"><span>13</span>Exclusão da conta e retenção</h2>
+<p class="box">Guardamos os dados enquanto a conta estiver ativa. Você pode excluir a conta a qualquer momento em Minha conta → Excluir conta, ou pedir a exclusão por <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a>.</p>
+<p>O que acontece na hora. A exclusão é imediata e não pode ser desfeita. Apagamos o acesso e os dados dos sistemas ativos: perfil, crianças, todos os dados de saúde, fotos e arquivos, chamados de suporte e registros de consentimento. O seu cadastro como assinante também é apagado no RevenueCat.</p>
+<p>O que pode permanecer, e por quanto tempo:</p>
+<ul><li>Cópias de segurança: até 7 dias, quando expiram sozinhas.</li><li>Registro de auditoria: sem conteúdo e sem vínculo com você, apenas com um código aleatório, mantido por 5 anos, para segurança e prestação de contas, e depois apagado.</li><li>Anthropic: até 30 dias, se você usou IA, nos termos da seção 10.</li><li>Registros técnicos: pelo período curto do provedor de hospedagem.</li><li>Apple e Google: o histórico de compras, segundo as regras e a lei aplicáveis a eles.</li><li>Dados que a lei nos obrigue a manter: pelo prazo exigido, conforme o art. 16 da LGPD.</li></ul>
+<p>Assinaturas. Excluir a conta, inclusive durante o teste grátis, não cancela uma assinatura contratada na Apple ou no Google. Para parar a cobrança, cancele a assinatura nas configurações da loja.</p>
+<p>A exclusão não alcança PDFs que você já exportou ou compartilhou com outras pessoas.</p>
+<h2 id="s14"><span>14</span>Seus direitos (LGPD)</h2>
+<p>O titular dos dados, ou o responsável legal que o representa, pode pedir:</p>
+<ul><li>confirmação de que tratamos seus dados;</li><li>acesso aos dados;</li><li>correção de dados incompletos, inexatos ou desatualizados;</li><li>anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desacordo com a lei;</li><li>portabilidade, quando aplicável;</li><li>informação sobre com quem compartilhamos os dados;</li><li>informação sobre a possibilidade de não consentir e sobre as consequências da recusa;</li><li>revogação de consentimentos;</li><li>oposição ao tratamento, nas hipóteses legais;</li><li>revisão de decisões tomadas unicamente por tratamento automatizado que afetem seus interesses, quando aplicável.</li></ul>
+<p class="box">Você mesmo pode revogar consentimentos, excluir a conta e exportar uma cópia dos seus dados pelo aplicativo, sem custo. Para qualquer outro pedido, escreva para <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a>. Podemos pedir informações para confirmar que você é o titular ou o responsável legal.</p>
+<p>Responderemos nos prazos da lei. A declaração completa sobre o tratamento dos seus dados será fornecida em até 15 dias, contados em dias corridos. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<h2 id="s15"><span>15</span>Alterações desta política e contato</h2>
+<p>Podemos atualizar esta política por mudanças na lei, na tecnologia ou no aplicativo. Cada versão é publicada com número e data, e o histórico fica disponível no aplicativo. Quando a mudança for relevante, avisaremos pelo aplicativo e pediremos um novo aceite. Se uma nova finalidade exigir consentimento, pediremos autorização específica antes de usá-la. Continuar usando o aplicativo não substitui um consentimento que a lei exige.</p>
+<p class="box">Contato para assuntos de privacidade: <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a>. Controladora: ABN Code Soluções Ltda, CNPJ 69.636.824/0001-59.</p>
+<h2 id="s16"><span>16</span>Importante</h2>
+<div class="box">
+<p>O Prontu Kids apoia o acompanhamento da saúde e do desenvolvimento infantil e não substitui consulta médica, psicológica, terapêutica ou de outro profissional habilitado. Os conteúdos gerados por IA podem conter imprecisões e não são diagnóstico, prescrição nem orientação clínica individual. Em caso de urgência ou de dúvida sobre a saúde da criança, procure um profissional de saúde ou o serviço de urgência (SAMU: 192).</p>
+</div>
+</article>
+</div>
+<footer><div class="wrap fg"><a class="brand" href="https://prontukids.com.br"><img src="/icone.png" alt="">Prontu Kids</a><span><a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a> · Instagram <a href="https://www.instagram.com/prontu.kids/">@prontu.kids</a></span><span>© 2026 ABN Code Soluções Ltda</span></div></footer>
+<script>(function(){var t=document.querySelector('.toc');if(!t)return;var b=t.querySelector('button');
+b.addEventListener('click',function(){var a=t.classList.toggle('open');b.setAttribute('aria-expanded',a?'true':'false');});
+t.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){if(t.classList.contains('open')){t.classList.remove('open');b.setAttribute('aria-expanded','false');}});});
+var ls=[].slice.call(t.querySelectorAll('a')),hs=ls.map(function(l){return document.getElementById(l.getAttribute('href').slice(1));});
+function marcar(){var i=0;hs.forEach(function(h,k){if(h&&h.getBoundingClientRect().top<120)i=k;});ls.forEach(function(l,k){l.classList.toggle('cur',k===i);});}
+addEventListener('scroll',marcar,{passive:true});marcar();})();</script>
 </body>
 </html>

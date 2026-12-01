@@ -1,113 +1,163 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Termos de Uso — Prontu Kids</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Termos de Uso · Prontu Kids</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-  :root { --roxo: #7B6EF6; --texto: #2A2D3E; --cinza: #5A5F7A; --borda: #E6E8F0; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: #F7F8FC; color: var(--texto); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  header { background: var(--roxo); color: #fff; padding: 20px 16px; }
-  header .marca { font-weight: 800; font-size: 20px; }
-  header .lema { font-size: 13px; opacity: .85; }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
-  h1 { color: var(--roxo); font-size: 26px; line-height: 1.25; margin: 0 0 6px; }
-  .data { color: var(--cinza); font-size: 14px; margin: 0 0 20px; }
-  section { background: #fff; border: 1px solid var(--borda); border-radius: 16px; padding: 16px 18px; margin: 0 0 12px; }
-  h2 { font-size: 17px; color: var(--roxo); margin: 0 0 8px; }
-  p { margin: 0 0 10px; } p:last-child { margin-bottom: 0; }
-  ul, ol { margin: 0 0 10px; padding-left: 22px; } li { margin: 0 0 6px; }
-  .aviso { background: #FFF7E6; border-color: #FFE4B5; }
-  a { color: var(--roxo); }
-  footer { text-align: center; color: var(--cinza); font-size: 13px; padding: 0 16px 32px; }
+:root{--v:#5420D6;--vd:#2B1173;--ink:#1C1445;--mute:#585180;--line:#E6E0FA;--soft:#F4F0FF;--sun:#FFC53D}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--v)}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,16px)}
+.top{background:var(--v);color:#fff;position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 90% at 85% 0%,#8A55FF,transparent 60%)}
+.nav{position:relative;display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:20px}
+.brand img{width:36px;height:36px;border-radius:10px}
+.nav .back{margin-left:auto;color:#E2D8FF;font-weight:700;font-size:15px;text-decoration:none}
+.hero{position:relative;padding:28px 0 0}
+.hero h1{margin:0;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.03em;font-weight:900}
+.hero p{margin:10px 0 0;color:#E2D8FF;font-weight:600}
+.tabs{display:flex;gap:4px;margin-top:26px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;white-space:nowrap;padding:12px 18px;border-radius:14px 14px 0 0;color:#E2D8FF;text-decoration:none;font-weight:800;font-size:15px}
+.tabs a.on{background:#fff;color:var(--v)}
+.doc{display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px;padding-top:40px;padding-bottom:64px}
+.toc{position:sticky;top:24px;align-self:start;background:var(--soft);border-radius:20px;padding:18px;max-height:calc(100vh - 48px);overflow:auto}
+.toc button{all:unset;display:block;font-size:14px;font-weight:800;color:var(--mute);margin-bottom:8px}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-size:14.5px;line-height:1.45}
+.toc a{color:var(--ink);text-decoration:none;font-weight:600}
+.toc a.cur{color:var(--v);font-weight:800}
+article{max-width:720px}
+.lead{font-size:19px;color:var(--mute);margin:0 0 28px}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:36px 0 10px;display:flex;gap:12px;align-items:baseline;scroll-margin-top:16px}
+h2 span{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--v);font-size:15px;font-weight:900}
+p{margin:0 0 14px}
+article ul,article ol{margin:0 0 14px;padding-left:24px}
+li{margin:0 0 6px}
+.box{background:#FFF6DE;border-radius:18px;padding:16px 20px;margin:18px 0}
+.box p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mute);font-size:14.5px}
+footer a{color:inherit}
+.fg{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+.fg .brand{color:var(--ink)}
+@media(max-width:860px){.doc{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:24px}.toc{position:static;max-height:none}
+.toc button{cursor:pointer;margin:0}.toc button::after{content:" ▾"}.toc.open button::after{content:" ▴"}
+.toc ol{display:none;margin-top:10px}.toc.open ol{display:grid}}
+@media(max-width:600px){.tabs a{padding:11px 13px;font-size:14px}}
 </style>
+<noscript><style>.toc ol{display:grid!important}.toc button::after{content:none!important}</style></noscript>
 </head>
 <body>
-<header><div class="marca">Prontu Kids</div><div class="lema">Cuidar hoje, colher amanhã.</div></header>
-<main>
-<h1>Termos de Uso</h1>
-<p class="data">Atualizados em 16 de outubro de 2026.</p>
-<section><p>Bem-vindo ao Prontu Kids! Ao utilizar nosso aplicativo, você concorda com os Termos de Uso descritos abaixo.</p><p>Leia com atenção antes de continuar. Se você não concordar com qualquer parte, recomendamos não utilizar o aplicativo.</p></section>
-<section><h2>Sobre o Prontu Kids</h2>
+<header class="top"><div class="wrap">
+<nav class="nav"><a class="brand" href="https://prontukids.com.br"><img src="/icone.png" alt="">Prontu Kids</a><a class="back" href="https://prontukids.com.br">← Voltar ao site</a></nav>
+<div class="hero"><h1>Termos de Uso</h1><p>Atualizados em 24 de novembro de 2026</p>
+<nav class="tabs" aria-label="Documentos"><a href="/privacidade/">Privacidade</a><a class="on" aria-current="page" href="/termos/">Termos de uso</a><a href="/excluir-conta/">Excluir conta</a></nav></div>
+</div></header>
+<div class="wrap doc">
+<nav class="toc" aria-label="Nesta página"><button type="button" aria-expanded="false">Nesta página: 19 seções</button><ol><li><a class="cur" href="#s1">1. Sobre o Prontu Kids</a></li><li><a href="#s2">2. O Que o Prontu Kids NÃO É</a></li><li><a href="#s3">3. Quem Pode Utilizar o Aplicativo</a></li><li><a href="#s4">4. Cadastro de Conta</a></li><li><a href="#s5">5. Informações Inseridas pelo Usuário</a></li><li><a href="#s6">6. Relatórios e Informações do Aplicativo</a></li><li><a href="#s7">7. Exportação e Compartilhamento de Relatórios</a></li><li><a href="#s8">8. Assinatura, Teste Grátis e Básico</a></li><li><a href="#s9">9. Privacidade e Dados</a></li><li><a href="#s10">10. Uso Adequado do Aplicativo</a></li><li><a href="#s11">11. Propriedade Intelectual</a></li><li><a href="#s12">12. Disponibilidade do Serviço</a></li><li><a href="#s13">13. Limitação de Responsabilidade</a></li><li><a href="#s14">14. Exclusão da Conta</a></li><li><a href="#s15">15. Atualizações dos Termos</a></li><li><a href="#s16">16. Encerramento do Serviço</a></li><li><a href="#s17">17. Legislação Aplicável</a></li><li><a href="#s18">18. Contato</a></li><li><a href="#s19">19. Importante</a></li></ol></nav>
+<article>
+<p class="lead">Bem-vindo ao Prontu Kids! Ao utilizar nosso aplicativo, você concorda com os Termos de Uso descritos abaixo. Leia com atenção antes de continuar. Se você não concordar com qualquer parte, recomendamos não utilizar o aplicativo.</p>
+<h2 id="s1"><span>1</span>Sobre o Prontu Kids</h2>
 <p>O Prontu Kids é uma ferramenta digital destinada à organização e acompanhamento do desenvolvimento infantil, permitindo ao responsável centralizar informações relacionadas à criança, incluindo histórico médico, vacinas, crescimento, marcos do desenvolvimento, observações e relatórios informativos.</p>
-<p>O aplicativo é acessível via plataforma web e mobile, oferecendo sincronização entre dispositivos.</p></section>
-<section><h2>O Que o Prontu Kids NÃO É</h2>
+<p>O aplicativo é acessível via plataforma web e mobile, oferecendo sincronização entre dispositivos.</p>
+<h2 id="s2"><span>2</span>O Que o Prontu Kids NÃO É</h2>
 <p>O Prontu Kids NÃO realiza diagnósticos médicos, NÃO diagnostica transtornos do desenvolvimento, NÃO substitui pediatras ou outros profissionais de saúde, NÃO fornece aconselhamento médico e NÃO oferece prescrição ou orientação clínica.</p>
-<p>As informações apresentadas no aplicativo possuem finalidade exclusivamente informativa e organizacional. Qualquer decisão relacionada à saúde da criança deve ser tomada em consulta com profissional qualificado.</p></section>
-<section><h2>Quem Pode Utilizar o Aplicativo</h2>
+<p>As informações apresentadas no aplicativo possuem finalidade exclusivamente informativa e organizacional. Qualquer decisão relacionada à saúde da criança deve ser tomada em consulta com profissional qualificado.</p>
+<h2 id="s3"><span>3</span>Quem Pode Utilizar o Aplicativo</h2>
 <p>O uso do aplicativo é permitido apenas para pessoas maiores de 18 anos ou pais, mães e responsáveis legais de crianças.</p>
-<p>O aplicativo não é destinado ao uso direto por crianças. Nenhuma criança deve criar sua própria conta ou ter acesso não supervisionado ao aplicativo.</p></section>
-<section><h2>Cadastro de Conta</h2>
+<p>O aplicativo não é destinado ao uso direto por crianças. Nenhuma criança deve criar sua própria conta ou ter acesso não supervisionado ao aplicativo.</p>
+<h2 id="s4"><span>4</span>Cadastro de Conta</h2>
 <p>O usuário é responsável por fornecer informações verdadeiras e manter dados atualizados durante todo o uso do aplicativo.</p>
 <p>O usuário deve proteger sua senha, manter a confidencialidade do acesso e notificar imediatamente qualquer uso não autorizado.</p>
 <p>O login poderá ser realizado via conta Google ou autenticação por e-mail, quando disponível.</p>
-<p>Você concorda em usar o aplicativo apenas para fins legítimos e de acordo com estes Termos.</p></section>
-<section><h2>Informações Inseridas pelo Usuário</h2>
+<p>Você concorda em usar o aplicativo apenas para fins legítimos e de acordo com estes Termos.</p>
+<h2 id="s5"><span>5</span>Informações Inseridas pelo Usuário</h2>
 <p>O responsável legal poderá cadastrar informações relacionadas à criança, incluindo nome, data de nascimento, histórico médico e outros dados pessoais.</p>
 <p>O usuário declara que:</p>
 <ul><li>Possui autorização legal para inserir os dados</li><li>As informações fornecidas são verdadeiras e precisas</li><li>Tem direito de usar essas informações dentro do contexto do aplicativo</li><li>Manterá a confidencialidade e proteção desses dados</li></ul>
-<p>A ABN Code Soluções Ltda não será responsável por informações falsas ou inseridas sem consentimento legal apropriado.</p></section>
-<section><h2>Relatórios e Informações do Aplicativo</h2>
+<p>A ABN Code Soluções Ltda não será responsável por informações falsas ou inseridas sem consentimento legal apropriado.</p>
+<h2 id="s6"><span>6</span>Relatórios e Informações do Aplicativo</h2>
 <p>O aplicativo pode gerar relatórios, históricos, gráficos, mapas e documentos em PDF baseados nas informações inseridas.</p>
 <p>Esses materiais possuem caráter exclusivamente informativo e não devem ser interpretados como diagnóstico, laudo clínico ou parecer profissional.</p>
-<p>Os usuários devem sempre consultar profissionais qualificados para interpretação adequada de qualquer informação relacionada à saúde da criança.</p></section>
-<section><h2>Exportação e Compartilhamento de Relatórios</h2>
+<p>Os usuários devem sempre consultar profissionais qualificados para interpretação adequada de qualquer informação relacionada à saúde da criança.</p>
+<h2 id="s7"><span>7</span>Exportação e Compartilhamento de Relatórios</h2>
 <p>O usuário poderá exportar relatórios em PDF e compartilhá-los com profissionais de saúde, responsáveis ou terceiros conforme necessário.</p>
 <p>Ao compartilhar informações, o usuário reconhece ser o único responsável pelo envio a terceiros e pelas consequências de tal compartilhamento.</p>
 <p>Recomendamos compartilhar informações apenas com profissionais de confiança e responsáveis legalmente autorizados.</p>
-<p>O Prontu Kids não monitora ou controla o uso subsequente das informações após o compartilhamento.</p></section>
-<section><h2>Privacidade e Dados</h2>
-<p>A utilização do aplicativo está sujeita à nossa Política de Privacidade, disponível em https://legal.prontukids.com.br/privacidade/.</p>
+<p>O Prontu Kids não monitora ou controla o uso subsequente das informações após o compartilhamento.</p>
+<h2 id="s8"><span>8</span>Assinatura, Teste Grátis e Básico</h2>
+<p>Acesso pelo aplicativo. Nos aplicativos para celular, o uso do Prontu Kids exige iniciar a assinatura pela loja do seu aparelho, com teste grátis de 14 dias quando a loja oferecer o teste para a sua conta. Durante o teste, você tem acesso completo. Se cancelar antes do fim do teste, você não paga nada.</p>
+<p>Teste grátis. Ao assinar pela primeira vez, você pode ter 14 dias de teste gratuito, se a loja do seu aparelho oferecer o teste para a sua conta. Para usar o teste é preciso contratar a assinatura na loja. Se você não cancelar antes do fim dos 14 dias, a assinatura é cobrada automaticamente e se renova a cada período até ser cancelada. Você cancela nas configurações da loja.</p>
+<p>Básico. Quando o teste ou a assinatura termina (por cancelamento ou vencimento), a conta passa ao básico, com: uma criança; carteirinha de vacinas: registrar doses, ver as doses e as próximas; alergias; o Aprender; serviços de saúde perto de você; suporte; exportar meus dados; excluir a conta. Nada do que você registrou é apagado: na criança do básico, você continua vendo, editando e apagando o que registrou; as demais crianças ficam guardadas e voltam a ficar disponíveis com a assinatura; e você pode exportar uma cópia de todos os seus dados a qualquer momento.</p>
+<h2 id="s9"><span>9</span>Privacidade e Dados</h2>
+<p>A utilização do aplicativo está sujeita à nossa Política de Privacidade, disponível em <a href="https://legal.prontukids.com.br/privacidade/">https://legal.prontukids.com.br/privacidade/</a>.</p>
 <p>Ao utilizar o Prontu Kids, o usuário concorda com a coleta, uso e armazenamento dos dados conforme descrito na Política de Privacidade.</p>
-<p>Recomendamos leitura atenta da Política antes de fornecer qualquer informação pessoal.</p></section>
-<section><h2>Uso Adequado do Aplicativo</h2>
+<p>Recomendamos leitura atenta da Política antes de fornecer qualquer informação pessoal.</p>
+<h2 id="s10"><span>10</span>Uso Adequado do Aplicativo</h2>
 <p>O usuário concorda em não utilizar o aplicativo para:</p>
 <ul><li>Fins ilícitos ou ilegais</li><li>Inserir informações fraudulentas ou enganosas</li><li>Tentar acessar contas ou dados de terceiros sem autorização</li><li>Comprometer a segurança ou funcionalidade do sistema</li><li>Fazer engenharia reversa ou copiar o código do aplicativo</li><li>Enviar conteúdo abusivo, discriminatório ou ofensivo</li></ul>
-<p>O uso indevido poderá resultar em suspensão imediata ou permanente da conta, sem direito a reembolso.</p></section>
-<section><h2>Propriedade Intelectual</h2>
+<p>O uso indevido poderá resultar em suspensão imediata ou permanente da conta, sem direito a reembolso.</p>
+<h2 id="s11"><span>11</span>Propriedade Intelectual</h2>
 <p>Todos os direitos de propriedade intelectual relacionados ao Prontu Kids pertencem à ABN Code Soluções Ltda (CNPJ 69.636.824/0001-59) ou seus fornecedores licenciados.</p>
 <p>Isso inclui: marca registrada, identidade visual, logotipos, design, interface, funcionalidades, textos, imagens e código.</p>
 <p>É expressamente proibido copiar, reproduzir, distribuir, modificar ou criar trabalhos derivados sem autorização prévia por escrito.</p>
-<p>O usuário recebe licença limitada, pessoal e não transferível para usar o aplicativo conforme estes Termos.</p></section>
-<section><h2>Disponibilidade do Serviço</h2>
+<p>O usuário recebe licença limitada, pessoal e não transferível para usar o aplicativo conforme estes Termos.</p>
+<h2 id="s12"><span>12</span>Disponibilidade do Serviço</h2>
 <p>A ABN Code Soluções Ltda se esforça para manter o aplicativo disponível continuamente. No entanto, o aplicativo poderá sofrer:</p>
 <ul><li>Manutenções programadas</li><li>Atualizações de segurança</li><li>Melhorias de funcionalidade</li><li>Interrupções técnicas inesperadas</li></ul>
 <p>Não garantimos funcionamento ininterrupto, livre de erros ou disponibilidade 100% do tempo.</p>
-<p>Tentaremos notificar sobre manutenções programadas com antecedência quando possível.</p></section>
-<section><h2>Limitação de Responsabilidade</h2>
+<p>Tentaremos notificar sobre manutenções programadas com antecedência quando possível.</p>
+<h2 id="s13"><span>13</span>Limitação de Responsabilidade</h2>
 <p>Na máxima extensão permitida pela legislação aplicável, a ABN Code Soluções Ltda não será responsável por:</p>
 <ul><li>Decisões médicas ou de saúde tomadas pelo usuário baseadas no aplicativo</li><li>Atrasos ou falhas na busca por avaliação profissional</li><li>Interpretações incorretas das informações apresentadas</li><li>Qualquer dano, direto ou indireto, resultante do uso do aplicativo</li><li>Perda de dados ou falhas no backup</li><li>Erros ou omissões nas informações</li></ul>
-<p>O usuário concorda em usar o aplicativo por sua conta e risco.</p></section>
-<section><h2>Exclusão da Conta</h2>
-<p>O usuário poderá excluir sua conta a qualquer momento através das configurações do Perfil ou enviando solicitação para contato@prontukids.com.br.</p>
+<p>O usuário concorda em usar o aplicativo por sua conta e risco.</p>
+<h2 id="s14"><span>14</span>Exclusão da Conta</h2>
+<p class="box">O usuário poderá excluir sua conta a qualquer momento em Minha conta → Excluir conta, ou enviando solicitação para <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a>.</p>
 <p>Após a exclusão:</p>
-<ul><li>Todos os dados pessoais e infantis serão removidos permanentemente</li><li>A exclusão é irreversível</li><li>Qualquer acesso futuro não será possível</li><li>Cópias de backup podem ser retidas por até 90 dias para fins de segurança</li></ul>
-<p>Nenhuma informação será compartilhada após a exclusão, exceto conforme requerido por lei.</p></section>
-<section><h2>Atualizações dos Termos</h2>
+<ul><li>Todos os dados pessoais e infantis serão removidos permanentemente</li><li>A exclusão é irreversível</li><li>Qualquer acesso futuro não será possível</li><li>Cópias de segurança podem ser retidas por até 7 dias, quando expiram sozinhas</li></ul>
+<p>Nenhuma informação será compartilhada após a exclusão, exceto conforme requerido por lei.</p>
+<h2 id="s15"><span>15</span>Atualizações dos Termos</h2>
 <p>Os presentes Termos de Uso poderão ser atualizados periodicamente para:</p>
 <ul><li>Refletir mudanças na legislação aplicável</li><li>Introduzir novas funcionalidades</li><li>Melhorar a segurança</li><li>Esclarecer políticas existentes</li></ul>
 <p>Alterações significativas serão notificadas via e-mail ou avisos dentro do aplicativo.</p>
 <p>O uso continuado do aplicativo após alterações representa sua concordância com os Termos atualizados.</p>
-<p>Recomendamos verificar periodicamente os Termos para estar ciente de qualquer mudança.</p></section>
-<section><h2>Encerramento do Serviço</h2>
+<p>Recomendamos verificar periodicamente os Termos para estar ciente de qualquer mudança.</p>
+<h2 id="s16"><span>16</span>Encerramento do Serviço</h2>
 <p>A ABN Code Soluções Ltda poderá descontinuar o serviço ou encerrar o acesso do usuário a qualquer momento, com notificação prévia quando possível.</p>
 <p>Em caso de encerramento do serviço:</p>
 <ul><li>Será concedido período razoável para que o usuário exporte seus dados</li><li>Todos os dados serão removidos após o período de transição</li><li>Nenhuma indenização será devida</li></ul>
-<p>O usuário será notificado sobre qualquer encerramento planejado.</p></section>
-<section><h2>Legislação Aplicável</h2>
+<p>O usuário será notificado sobre qualquer encerramento planejado.</p>
+<h2 id="s17"><span>17</span>Legislação Aplicável</h2>
 <p>Estes Termos de Uso são regidos e interpretados de acordo com as leis da República Federativa do Brasil.</p>
 <p>Legislação aplicável:</p>
 <ul><li>Lei Geral de Proteção de Dados (LGPD) - Lei 13.709/2018</li><li>Código de Defesa do Consumidor - Lei 8.078/1990</li><li>Código Civil Brasileiro</li><li>Demais leis e regulamentos aplicáveis</li></ul>
-<p>Qualquer litígio será submetido à jurisdição dos tribunais brasileiros, especificamente em São Paulo.</p></section>
-<section><h2>Contato</h2>
+<p>Qualquer litígio será submetido à jurisdição dos tribunais brasileiros, especificamente em São Paulo.</p>
+<h2 id="s18"><span>18</span>Contato</h2>
 <p>Dúvidas, reclamações ou solicitações relacionadas a estes Termos de Uso podem ser encaminhadas para:</p>
-<p>E-mail: contato@prontukids.com.br</p>
+<p class="box">E-mail: <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a></p>
 <p>Responsável: ABN Code Soluções Ltda (CNPJ 69.636.824/0001-59)</p>
 <p>Responderemos todas as solicitações no prazo máximo previsto em lei.</p>
-<p>Seu feedback é importante para nós e ajuda a melhorar o Prontu Kids continuamente.</p></section>
-<section class="aviso"><h2>Importante</h2><p>O Prontu Kids é uma ferramenta de apoio ao acompanhamento infantil e não substitui avaliação médica, psicológica, terapêutica ou profissional especializada.</p></section>
-</main>
-<footer>Prontu Kids · <a href="/privacidade/">Política de Privacidade</a> · <a href="/termos/">Termos de Uso</a> · <a href="/excluir-conta/">Excluir conta e dados</a> · <a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a></footer>
+<p>Seu feedback é importante para nós e ajuda a melhorar o Prontu Kids continuamente.</p>
+<h2 id="s19"><span>19</span>Importante</h2>
+<div class="box">
+<p>O Prontu Kids é uma ferramenta de apoio ao acompanhamento infantil e não substitui avaliação médica, psicológica, terapêutica ou profissional especializada.</p>
+</div>
+</article>
+</div>
+<footer><div class="wrap fg"><a class="brand" href="https://prontukids.com.br"><img src="/icone.png" alt="">Prontu Kids</a><span><a href="mailto:contato@prontukids.com.br">contato@prontukids.com.br</a> · Instagram <a href="https://www.instagram.com/prontu.kids/">@prontu.kids</a></span><span>© 2026 ABN Code Soluções Ltda</span></div></footer>
+<script>(function(){var t=document.querySelector('.toc');if(!t)return;var b=t.querySelector('button');
+b.addEventListener('click',function(){var a=t.classList.toggle('open');b.setAttribute('aria-expanded',a?'true':'false');});
+t.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){if(t.classList.contains('open')){t.classList.remove('open');b.setAttribute('aria-expanded','false');}});});
+var ls=[].slice.call(t.querySelectorAll('a')),hs=ls.map(function(l){return document.getElementById(l.getAttribute('href').slice(1));});
+function marcar(){var i=0;hs.forEach(function(h,k){if(h&&h.getBoundingClientRect().top<120)i=k;});ls.forEach(function(l,k){l.classList.toggle('cur',k===i);});}
+addEventListener('scroll',marcar,{passive:true});marcar();})();</script>
 </body>
 </html>
